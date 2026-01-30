@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Session 36</title>
+    </head>
+    <body>
+        <center>
+            <h1> Color Changer </h1>
+            <label> Select Color:</label>
+            <select id="color">
+                <option value="">default</option>
+                <option value="red">red</option>
+                <option value="blue">blue</option>
+                <option value="green">green</option>
+            </select>
+            <button onclick="colorChange()"> Change Color </button>
+        </center>
+        <script>
+            function colorChange(){
+                let selected = document.getElementById("color").value;
+                var body = document.body;
+                if(selected == "red"){
+                    body.style.backgroundColor = "red";
+                }else if(selected == "blue"){
+                    body.style.backgroundColor = "blue";
+                }else if(selected == "green"){
+                    body.style.backgroundColor = "green";
+                }else{
+                    body.style.backgroundColor = "white";
+                }
+            }
+        </script>
+    </body>
+</html>
